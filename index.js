@@ -1,7 +1,7 @@
 // Added a simple login simulation feature
 
 function greet(name) {
-  return `Hi ${name}, this is from feature-1 branch 👋`;
+  return `Hello, ${name}! Welcome to the project.`;
 }
 
 function login(username, password) {
